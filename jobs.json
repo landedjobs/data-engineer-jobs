@@ -1,5 +1,105 @@
 [
   {
+    "dedupeKey": "job:c32de3a3-b736-491c-ba41-0118f257f277",
+    "companyId": "company_61bf44fdbed16f486e053fdd1cff3b38",
+    "company": "Gong",
+    "companyDomain": "gong.io",
+    "role": "Lead Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c32de3a3-b736-491c-ba41-0118f257f277?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac32de3a3-b736-491c-ba41-0118f257f277",
+    "location": "Austin, TX +4",
+    "locations": [
+      "Austin, TX",
+      "Chicago, IL",
+      "New York City, NY",
+      "Salt Lake City, UT",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "Snowflake",
+      "AWS",
+      "BigQuery",
+      "Python",
+      "SQL",
+      "dbt",
+      "Jenkins",
+      "Salesforce"
+    ],
+    "posted": "2026-12-14T20:54:39.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$7.3B valuation",
+      "Series E"
+    ]
+  },
+  {
+    "dedupeKey": "job:b0baf18e-916e-447e-b857-10c35673794f",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Data Engineer, People Innovation Labs",
+    "applyUrl": "https://www.landed.jobs/jobs/b0baf18e-916e-447e-b857-10c35673794f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab0baf18e-916e-447e-b857-10c35673794f",
+    "location": "San Francisco, CA · US",
+    "locations": [
+      "San Francisco, CA",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [
+      "AI agents",
+      "Databricks",
+      "Python",
+      "Java",
+      "Scala",
+      "Airflow",
+      "Snowflake",
+      "Spark"
+    ],
+    "posted": "2026-12-14T16:37:11.386Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2caed0e8-6dbd-49fa-a6c1-ada8b1e3d50f",
+    "companyId": "company_9771214d788abf9b6e7f7feef7813050",
+    "company": "DoorDash",
+    "companyDomain": "doordash.com",
+    "role": "Engineering Manager, Data Lakehouse & Orchestration",
+    "applyUrl": "https://www.landed.jobs/jobs/2caed0e8-6dbd-49fa-a6c1-ada8b1e3d50f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2caed0e8-6dbd-49fa-a6c1-ada8b1e3d50f",
+    "location": "San Francisco, CA +3",
+    "locations": [
+      "San Francisco, CA",
+      "Sunnyvale, CA",
+      "Seattle, WA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "Scala"
+    ],
+    "posted": "2026-12-14T14:47:33.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S13",
+      "$85.9B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:d402c0f0-4578-457e-afe4-16b9be696d72",
     "companyId": "company_49e924152eb5299fcce277ca5357ec80",
     "company": "Vuori",
@@ -1970,42 +2070,15 @@
     ]
   },
   {
-    "dedupeKey": "job:1c87a8ff-9dce-4383-95a6-345782348071",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Senior Synthetic Data Engineer - Autonomous Driving",
-    "applyUrl": "https://www.landed.jobs/jobs/1c87a8ff-9dce-4383-95a6-345782348071?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1c87a8ff-9dce-4383-95a6-345782348071",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:db336eb6-55fb-4fe8-9c50-0e921103e8e2",
+    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
+    "company": "Texas Instruments",
+    "companyDomain": "ti.com",
+    "role": "Manager, Data Engineering (Employee Identity Domain)",
+    "applyUrl": "https://www.landed.jobs/jobs/db336eb6-55fb-4fe8-9c50-0e921103e8e2?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Adb336eb6-55fb-4fe8-9c50-0e921103e8e2",
+    "location": "Dallas, TX",
     "locations": [
-      "Santa Clara, CA",
-      "Wa, Ghana"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "computer vision",
-      "Python"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:76e8cd02-7781-4659-9214-3f4a15c2f6c0",
-    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
-    "company": "NVIDIA",
-    "companyDomain": "nvidia.com",
-    "role": "Data Application Engineer, Enterprise Data Management",
-    "applyUrl": "https://www.landed.jobs/jobs/76e8cd02-7781-4659-9214-3f4a15c2f6c0?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A76e8cd02-7781-4659-9214-3f4a15c2f6c0",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
+      "Dallas, TX"
     ],
     "remote": "",
     "region": "us",
@@ -2013,147 +2086,381 @@
     "level": "senior",
     "skills": [
       "Databricks",
-      "Spark",
-      "Delta Lake",
-      "ETL/ELT pipelines",
-      "API integrations",
-      "microservices",
-      "event-driven data patterns",
-      "data modeling",
-      "metadata catalogs",
-      "lineage frameworks"
+      "AWS"
     ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-15T15:18:51.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$4.9T valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:40695096-a4ce-464c-84f0-f8cd900c7873",
-    "companyId": "company_b8cfd31bc77c9cf605325778aef61a18",
-    "company": "Xometry",
-    "companyDomain": "xometry.com",
-    "role": "Staff Data Engineer (Analytics Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/40695096-a4ce-464c-84f0-f8cd900c7873?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A40695096-a4ce-464c-84f0-f8cd900c7873",
-    "location": "Denver, CO +2",
+    "dedupeKey": "job:b66604e6-eb2e-4067-882d-288ae242def9",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Senior Manager, Business Data & Analytics (PL)",
+    "applyUrl": "https://www.landed.jobs/jobs/b66604e6-eb2e-4067-882d-288ae242def9?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab66604e6-eb2e-4067-882d-288ae242def9",
+    "location": "Austin, TX · Southlake, TX",
     "locations": [
-      "Denver, CO",
-      "North Bethesda, MD",
-      "Boston, MA"
+      "Austin, TX",
+      "Southlake, TX"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "data_engineering",
-    "level": "staff",
-    "skills": [
-      "observability",
-      "Airflow",
-      "dbt",
-      "CI/CD"
-    ],
-    "posted": "2026-11-24T22:46:28.000Z",
-    "companyTier": "A",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T05:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$4.7B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:941f6959-880d-49fd-b90f-5ab590c00c36",
-    "companyId": "company_b8cfd31bc77c9cf605325778aef61a18",
-    "company": "Xometry",
-    "companyDomain": "xometry.com",
-    "role": "Staff Data Engineer (Analytics Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/941f6959-880d-49fd-b90f-5ab590c00c36?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A941f6959-880d-49fd-b90f-5ab590c00c36",
-    "location": "Waltham, MA +2",
+    "dedupeKey": "job:ea927673-5734-4269-b2dc-f78bf1408c6c",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Senior Manager, Business Data and Analytics (IC)",
+    "applyUrl": "https://www.landed.jobs/jobs/ea927673-5734-4269-b2dc-f78bf1408c6c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aea927673-5734-4269-b2dc-f78bf1408c6c",
+    "location": "Southlake, TX +4",
     "locations": [
-      "Waltham, MA",
-      "North Bethesda, MD",
-      "Boston, MA"
+      "Southlake, TX",
+      "Lone Tree, CO",
+      "San Francisco, CA",
+      "Austin, TX",
+      "Phoenix, AZ"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "data_engineering",
-    "level": "staff",
+    "level": "senior",
     "skills": [
-      "observability",
-      "Airflow",
-      "dbt",
-      "CI/CD"
-    ],
-    "posted": "2026-11-24T22:46:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$4.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:88f61554-8550-4b3f-9c35-e675d5af5e9a",
-    "companyId": "company_b8cfd31bc77c9cf605325778aef61a18",
-    "company": "Xometry",
-    "companyDomain": "xometry.com",
-    "role": "Staff Data Engineer (Analytics Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/88f61554-8550-4b3f-9c35-e675d5af5e9a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A88f61554-8550-4b3f-9c35-e675d5af5e9a",
-    "location": "North Bethesda, MD · Boston, MA",
-    "locations": [
-      "North Bethesda, MD",
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [
+      "Python",
       "SQL",
-      "dbt",
-      "Airflow",
-      "observability",
-      "Kafka",
-      "Terraform"
+      "BigQuery",
+      "Google Cloud"
     ],
-    "posted": "2026-11-24T22:46:20.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-15T05:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$4.7B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:14448dd2-2f75-4111-884a-b67368aa8efc",
-    "companyId": "company_2abdff4b68862edf6bd461c14b4528f9",
-    "company": "Decagon",
-    "companyDomain": "decagon.ai",
-    "role": "Staff Software Engineer, Data Infrastructure",
-    "applyUrl": "https://www.landed.jobs/jobs/14448dd2-2f75-4111-884a-b67368aa8efc?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A14448dd2-2f75-4111-884a-b67368aa8efc",
+    "dedupeKey": "job:c523164b-9352-4c39-a29c-b09125f8a600",
+    "companyId": "company_e3e8e061ec1ebfa20063101e4f0e3abb",
+    "company": "Rexel",
+    "companyDomain": "rexel.com",
+    "role": "Senior Pricing Automation & Data Solutions Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/c523164b-9352-4c39-a29c-b09125f8a600?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac523164b-9352-4c39-a29c-b09125f8a600",
     "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
+      "Dallas, TX"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "data_engineering",
-    "level": "staff",
+    "level": "senior",
     "skills": [
-      "AI agents",
-      "Kafka",
-      "Airflow",
-      "BigQuery",
-      "dbt",
+      "go",
+      "SQL",
       "Snowflake",
+      "Python",
+      "JavaScript",
+      "Power BI"
+    ],
+    "posted": "2026-12-14T21:23:33.651Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5d609d23-32e5-4416-a41f-92848a7a55c7",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Director, Architect Principal - Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/5d609d23-32e5-4416-a41f-92848a7a55c7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A5d609d23-32e5-4416-a41f-92848a7a55c7",
+    "location": "Southlake, TX",
+    "locations": [
+      "Southlake, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "director",
+    "skills": [
+      "Tableau",
+      "Power BI",
+      "Airflow",
+      "Google Cloud",
+      "Snowflake",
+      "BigQuery",
+      "Python",
+      "Java"
+    ],
+    "posted": "2026-12-14T05:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4b585e0b-106a-46de-b77f-684564cbdbdf",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Data Engineer 4",
+    "applyUrl": "https://www.landed.jobs/jobs/4b585e0b-106a-46de-b77f-684564cbdbdf?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4b585e0b-106a-46de-b77f-684564cbdbdf",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "microservices",
+      "SQL",
+      "Python",
+      "Java",
+      "Scala",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Spark",
       "Databricks",
+      "Airflow",
+      "observability"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5a5205ce-4aad-457f-974b-21ede30202a3",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Database Administrator",
+    "applyUrl": "https://www.landed.jobs/jobs/5a5205ce-4aad-457f-974b-21ede30202a3?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A5a5205ce-4aad-457f-974b-21ede30202a3",
+    "location": "McLean, VA · Fort Belvoir, VA",
+    "locations": [
+      "McLean, VA",
+      "Fort Belvoir, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "Java",
       "AWS",
       "Azure",
-      "Kubernetes"
+      "Python",
+      "CI/CD"
     ],
-    "posted": "2026-11-23T22:37:10.409Z",
-    "companyTier": "A",
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.5B valuation"
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:64f93e28-b9fe-4dd2-9731-54c1201fba2f",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "AI - Canonical Data & Integration Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/64f93e28-b9fe-4dd2-9731-54c1201fba2f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A64f93e28-b9fe-4dd2-9731-54c1201fba2f",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [
+      "observability",
+      "AI agents",
+      "retrieval-augmented generation"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:6ec80b7b-0a63-477a-bef1-300105536f23",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Data Engineer, Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/6ec80b7b-0a63-477a-bef1-300105536f23?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6ec80b7b-0a63-477a-bef1-300105536f23",
+    "location": "Alexandria, VA",
+    "locations": [
+      "Alexandria, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "TS"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:81cd3699-4ae8-4e75-aa45-28e64fae907c",
+    "companyId": "company_1f57811fa8bffbb3fc87ecc969823161",
+    "company": "Remitly",
+    "companyDomain": "remitly.com",
+    "role": "Senior Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/81cd3699-4ae8-4e75-aa45-28e64fae907c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A81cd3699-4ae8-4e75-aa45-28e64fae907c",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Spark",
+      "AWS",
+      "Python",
+      "Java",
+      "Go",
+      "Scala"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$4.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:96cf3134-1755-404c-a302-ab77f96af62f",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "Senior Oracle DBA",
+    "applyUrl": "https://www.landed.jobs/jobs/96cf3134-1755-404c-a302-ab77f96af62f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A96cf3134-1755-404c-a302-ab77f96af62f",
+    "location": "Omaha, NE · Frisco, TX",
+    "locations": [
+      "Omaha, NE",
+      "Frisco, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9d8328a8-855f-446e-9c33-8011132b2100",
+    "companyId": "company_548fff8316ff3b8a015354bf692b1657",
+    "company": "3M",
+    "companyDomain": "3m.com",
+    "role": "Senior Data Engineer - Enterprise Data Products",
+    "applyUrl": "https://www.landed.jobs/jobs/9d8328a8-855f-446e-9c33-8011132b2100?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A9d8328a8-855f-446e-9c33-8011132b2100",
+    "location": "Maplewood, MN",
+    "locations": [
+      "Maplewood, MN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "Databricks",
+      "Azure",
+      "Power BI",
+      "AWS"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:a2c92373-042b-46c0-8e97-772dc92660e9",
+    "companyId": "company_0325f6f722ed979eed78aa97134ebca6",
+    "company": "Constellation Software",
+    "companyDomain": "csisoftware.com",
+    "role": "Senior Data Engineer, Marketing",
+    "applyUrl": "https://www.landed.jobs/jobs/a2c92373-042b-46c0-8e97-772dc92660e9?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aa2c92373-042b-46c0-8e97-772dc92660e9",
+    "location": "Rochester, NY · Chicago, IL",
+    "locations": [
+      "Rochester, NY",
+      "Chicago, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Snowflake",
+      "AWS",
+      "dbt"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$45.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:c98c3fd6-cdf6-44b7-8df4-5c41b193404c",
+    "companyId": "company_e592825334f1fc744961095633b34508",
+    "company": "Bloom Energy",
+    "companyDomain": "bloomenergy.com",
+    "role": "Principal Engineer, Predictive Analytics – Operational Excellence",
+    "applyUrl": "https://www.landed.jobs/jobs/c98c3fd6-cdf6-44b7-8df4-5c41b193404c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac98c3fd6-cdf6-44b7-8df4-5c41b193404c",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$60.6B valuation",
+      "Public"
     ]
   },
   {
@@ -2781,33 +3088,6 @@
     ]
   },
   {
-    "dedupeKey": "job:89822b50-2217-4c68-80e7-54ea82f93ac2",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Financial Management Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/89822b50-2217-4c68-80e7-54ea82f93ac2?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A89822b50-2217-4c68-80e7-54ea82f93ac2",
-    "location": "Arlington, VA",
-    "locations": [
-      "Arlington, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "DataBricks",
-      "Power BI"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:abd3ae4a-57ef-49a0-926e-c37755937cf1",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -3009,29 +3289,6 @@
     ]
   },
   {
-    "dedupeKey": "job:243bd89e-5b11-4257-86d9-21ab89d12a6f",
-    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
-    "company": "Omnicom Group",
-    "companyDomain": "omc.com",
-    "role": "Director, Data Management",
-    "applyUrl": "https://www.landed.jobs/jobs/243bd89e-5b11-4257-86d9-21ab89d12a6f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A243bd89e-5b11-4257-86d9-21ab89d12a6f",
-    "location": "New York City, NY · Chicago, IL",
-    "locations": [
-      "New York City, NY",
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:30695a5e-9877-493c-871a-cde415819ae6",
     "companyId": "company_31d8ea42c3dd951a210d17b32934830e",
     "company": "Tandem Diabetes",
@@ -3213,36 +3470,6 @@
     ]
   },
   {
-    "dedupeKey": "job:aba7903d-8668-4224-9bf8-3b76a0417106",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "Platform and Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/aba7903d-8668-4224-9bf8-3b76a0417106?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aaba7903d-8668-4224-9bf8-3b76a0417106",
-    "location": "Honolulu, HI",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "PySpark",
-      "Databricks",
-      "LLMs",
-      "Typescript",
-      "React",
-      "Angular"
-    ],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:b68d953a-e9b2-4660-b17b-dae526a07384",
     "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
     "company": "FIS",
@@ -3355,44 +3582,6 @@
       "Databricks",
       "Airflow",
       "observability"
-    ],
-    "posted": "2026-12-08T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4e9789ca-de80-4cae-8fe0-9c605bcb9282",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Data Engineer 5",
-    "applyUrl": "https://www.landed.jobs/jobs/4e9789ca-de80-4cae-8fe0-9c605bcb9282?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4e9789ca-de80-4cae-8fe0-9c605bcb9282",
-    "location": "McLean, VA +3",
-    "locations": [
-      "McLean, VA",
-      "Richmond, VA",
-      "Plano, TX",
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "microservices",
-      "Snowflake",
-      "Databricks",
-      "SQL",
-      "Python",
-      "Java",
-      "Scala",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "Spark",
-      "Airflow"
     ],
     "posted": "2026-12-08T00:00:00.000Z",
     "companyTier": "B",
@@ -3531,42 +3720,6 @@
     ]
   },
   {
-    "dedupeKey": "job:6cc917f0-6ccf-4841-81b5-470e4ba619b3",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Oracle/ SQL Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/6cc917f0-6ccf-4841-81b5-470e4ba619b3?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6cc917f0-6ccf-4841-81b5-470e4ba619b3",
-    "location": "Phoenix, AZ · Southlake, TX",
-    "locations": [
-      "Phoenix, AZ",
-      "Southlake, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Oracle",
-      "SQL server",
-      "SQL development",
-      "stored procedures",
-      "performance tuning",
-      "data modeling",
-      "Crystal Reports",
-      "ETL processes",
-      "BigQuery",
-      "Python",
-      "shell scripting",
-      "CI/CD concepts"
-    ],
-    "posted": "2026-12-07T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:5f7fbd74-c6b0-4c37-9ea8-24245faf45f9",
     "companyId": "company_b8a47c7e48c41f0470223b18889960d0",
     "company": "Bms",
@@ -3589,6 +3742,67 @@
       "LLMs"
     ],
     "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d8c19419-cc1b-4276-aaec-7b63bc0bb8eb",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Senior Software Engineer(Distributed Systems)",
+    "applyUrl": "https://www.landed.jobs/jobs/d8c19419-cc1b-4276-aaec-7b63bc0bb8eb?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad8c19419-cc1b-4276-aaec-7b63bc0bb8eb",
+    "location": "Pleasanton, CA",
+    "locations": [
+      "Pleasanton, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "dbt",
+      "SQL",
+      "Apache Superset",
+      "Metabase",
+      "Airflow",
+      "Trino",
+      "Apache Iceberg",
+      "Delta Lake",
+      "Hudi",
+      "Python",
+      "Java",
+      "Go"
+    ],
+    "posted": "2026-12-07T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4ca5519f-104d-4c88-9af7-2094da7c1b16",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Distinguished Engineer, Data & AI Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/4ca5519f-104d-4c88-9af7-2094da7c1b16?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4ca5519f-104d-4c88-9af7-2094da7c1b16",
+    "location": "New York City, NY · Eagan, MN",
+    "locations": [
+      "New York City, NY",
+      "Eagan, MN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "principal",
+    "skills": [
+      "Salesforce"
+    ],
+    "posted": "2026-12-06T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
@@ -4097,36 +4311,6 @@
     ]
   },
   {
-    "dedupeKey": "job:c309acc0-3213-470c-9f55-e7a24a9ad07c",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Cloud Data Platform Administrator",
-    "applyUrl": "https://www.landed.jobs/jobs/c309acc0-3213-470c-9f55-e7a24a9ad07c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac309acc0-3213-470c-9f55-e7a24a9ad07c",
-    "location": "Austin, TX · Southlake, TX",
-    "locations": [
-      "Austin, TX",
-      "Southlake, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Google Cloud services including BigQuery, Cloud Composer, Cloud Run, Cloud Storage, Cloud Functions, and Dataflow",
-      "Terraform or comparable Infrastructure-as-Code (IaC) tools",
-      "CI/CD automation using GitHub Actions, Liquibase, or similar technologies",
-      "Advanced Python scripting",
-      "operational dashboards and reporting solutions using Tableau, Power BI, or comparable reporting tools",
-      "incident management and ticketing platforms such as Jira, Remedy, or equivalent solutions"
-    ],
-    "posted": "2026-12-02T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:2e015af1-ac82-42af-aab8-6de2d0440137",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -4184,31 +4368,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$1.2B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4ca5519f-104d-4c88-9af7-2094da7c1b16",
-    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
-    "company": "Thomson Reuters",
-    "companyDomain": "thomsonreuters.com",
-    "role": "Distinguished Engineer, Data & AI Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/4ca5519f-104d-4c88-9af7-2094da7c1b16?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4ca5519f-104d-4c88-9af7-2094da7c1b16",
-    "location": "New York City, NY · Eagan, MN",
-    "locations": [
-      "New York City, NY",
-      "Eagan, MN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "principal",
-    "skills": [
-      "Salesforce"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
       "Public"
     ]
   },
@@ -4405,38 +4564,6 @@
     ]
   },
   {
-    "dedupeKey": "job:33bbdfea-2274-4e1f-93a0-502c4817abe3",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Sr Manager, Database and Data Engineering (PL)",
-    "applyUrl": "https://www.landed.jobs/jobs/33bbdfea-2274-4e1f-93a0-502c4817abe3?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A33bbdfea-2274-4e1f-93a0-502c4817abe3",
-    "location": "Austin, TX · Southlake, TX",
-    "locations": [
-      "Austin, TX",
-      "Southlake, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Kafka",
-      "observability",
-      "Python",
-      "Java",
-      "SQL",
-      "PostgreSQL",
-      "containers",
-      "microservices"
-    ],
-    "posted": "2026-11-30T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:5e2a608a-d79e-45dc-baf4-1fb4c41f3c65",
     "companyId": "company_c8a2f0acf71895c41676bc0c39751c0d",
     "company": "Trend Micro",
@@ -4550,328 +4677,69 @@
     ]
   },
   {
-    "dedupeKey": "job:29286576-add2-45d1-8adc-7d177857aa8a",
-    "companyId": "company_21c5b55e18e6477425175e2207f376f5",
-    "company": "Upside",
-    "companyDomain": "upside.com",
-    "role": "Analytics Engineer, Data Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/29286576-add2-45d1-8adc-7d177857aa8a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A29286576-add2-45d1-8adc-7d177857aa8a",
-    "location": "New York City, NY +2",
+    "dedupeKey": "job:6c226752-81a1-4ab1-b5af-265e34ea6b8a",
+    "companyId": "company_d30344c72f0d6193ec1ea65b026149fc",
+    "company": "ALTEN Technology USA",
+    "companyDomain": "altenusa.com",
+    "role": "Data Migration Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/6c226752-81a1-4ab1-b5af-265e34ea6b8a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6c226752-81a1-4ab1-b5af-265e34ea6b8a",
+    "location": "Kinston, NC · Greensboro, NC",
     "locations": [
-      "New York City, NY",
-      "Austin, TX",
-      "Chicago, IL"
+      "Kinston, NC",
+      "Greensboro, NC"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "data_engineering",
     "level": "",
-    "skills": [],
-    "posted": "2026-11-25T18:07:54.520Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2830dca1-5c14-4df3-8288-f7df629f60c7",
-    "companyId": "company_c8a2f0acf71895c41676bc0c39751c0d",
-    "company": "Trend Micro",
-    "companyDomain": "trendmicro.com",
-    "role": "Senior Data Engineer – Sustaining Engineering Group (SEG)",
-    "applyUrl": "https://www.landed.jobs/jobs/2830dca1-5c14-4df3-8288-f7df629f60c7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2830dca1-5c14-4df3-8288-f7df629f60c7",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
     "skills": [
-      "Databricks",
-      "distributed systems",
-      "SQL",
-      "dbt",
-      "Spark",
-      "Snowflake",
-      "BigQuery",
-      "agentic workflows",
-      "Kafka",
-      "observability"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:31a2b3eb-7391-4d99-bce6-a398c6fac773",
-    "companyId": "company_c8a2f0acf71895c41676bc0c39751c0d",
-    "company": "Trend Micro",
-    "companyDomain": "trendmicro.com",
-    "role": "Staff Data Engineer – Sustaining Engineering Group (SEG)",
-    "applyUrl": "https://www.landed.jobs/jobs/31a2b3eb-7391-4d99-bce6-a398c6fac773?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A31a2b3eb-7391-4d99-bce6-a398c6fac773",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [
-      "Databricks",
-      "distributed systems",
-      "SQL",
-      "dbt",
-      "Spark",
-      "Snowflake",
-      "BigQuery",
-      "agentic workflows",
-      "Kafka",
-      "observability"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:5c003a0f-7ffa-44b9-ab2a-e6453e99cb51",
-    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
-    "company": "Omnicom Group",
-    "companyDomain": "omc.com",
-    "role": "Data Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/5c003a0f-7ffa-44b9-ab2a-e6453e99cb51?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A5c003a0f-7ffa-44b9-ab2a-e6453e99cb51",
-    "location": "Parsippany, NJ +2",
-    "locations": [
-      "Parsippany, NJ",
-      "New York City, NY",
-      "Philadelphia, PA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Databricks",
-      "AWS",
-      "CI/CD"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f65a94e0-681f-4a5e-aa6d-fbf08235644e",
-    "companyId": "company_bd94952bdd12c078bebf458f20ef827e",
-    "company": "Gilead",
-    "companyDomain": "gilead.com",
-    "role": "Director, SAP BDC, BTP, Reporting & Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/f65a94e0-681f-4a5e-aa6d-fbf08235644e?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Af65a94e0-681f-4a5e-aa6d-fbf08235644e",
-    "location": "Raleigh, NC",
-    "locations": [
-      "Raleigh, NC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "director",
-    "skills": [
-      "Snowflake",
-      "Databricks",
-      "Azure"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:1179e4f7-ac28-4127-899f-17e1fc3e68d1",
-    "companyId": "company_232234818ca7b5dd12d772b39622e569",
-    "company": "AssemblyAI",
-    "companyDomain": "assemblyai.com",
-    "role": "Senior Analytics Engineer, AI & Agents",
-    "applyUrl": "https://www.landed.jobs/jobs/1179e4f7-ac28-4127-899f-17e1fc3e68d1?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1179e4f7-ac28-4127-899f-17e1fc3e68d1",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "go",
-      "dbt"
-    ],
-    "posted": "2026-11-24T16:31:43.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S17",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:24ff6eca-b1f7-4381-a93a-341d400922d8",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Senior Analyst, Data Operations - PayPal Ads",
-    "applyUrl": "https://www.landed.jobs/jobs/24ff6eca-b1f7-4381-a93a-341d400922d8?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A24ff6eca-b1f7-4381-a93a-341d400922d8",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "dbt",
-      "LLM",
-      "CI/CD",
       "Python",
       "SQL",
-      "Tableau"
+      "Tableau",
+      "Looker",
+      "Power BI"
     ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-15T22:03:05.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:66198b9d-f3d4-4ed3-b52e-b3ea2399b4cb",
-    "companyId": "company_9269ce0462b0518683d37ee03cfd4189",
-    "company": "SPS Commerce",
-    "companyDomain": "spscommerce.com",
-    "role": "Manager I, Development",
-    "applyUrl": "https://www.landed.jobs/jobs/66198b9d-f3d4-4ed3-b52e-b3ea2399b4cb?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A66198b9d-f3d4-4ed3-b52e-b3ea2399b4cb",
-    "location": "US",
+    "dedupeKey": "job:f86b0c99-47f1-495c-949e-be6c236fcb60",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Full Stack Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/f86b0c99-47f1-495c-949e-be6c236fcb60?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Af86b0c99-47f1-495c-949e-be6c236fcb60",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "US"
+      "Dearborn, MI"
     ],
-    "remote": "hybrid",
-    "region": "us",
+    "remote": "remote",
+    "region": "remote",
     "family": "data_engineering",
-    "level": "mid",
+    "level": "",
     "skills": [
-      "SQL"
-    ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:686439d2-ee31-4f0b-98ff-d330bc1e2410",
-    "companyId": "company_5def14c5ef002f14c05286870f7061c4",
-    "company": "Moderna",
-    "companyDomain": "modernatx.com",
-    "role": "Senior Analytics Engineer, People Data",
-    "applyUrl": "https://www.landed.jobs/jobs/686439d2-ee31-4f0b-98ff-d330bc1e2410?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A686439d2-ee31-4f0b-98ff-d330bc1e2410",
-    "location": "Cambridge, MA",
-    "locations": [
-      "Cambridge, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$57.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a853270f-5176-4b8c-afc9-3d8680f28f9b",
-    "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
-    "company": "Global Payments",
-    "companyDomain": "globalpayments.com",
-    "role": "Lead Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/a853270f-5176-4b8c-afc9-3d8680f28f9b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aa853270f-5176-4b8c-afc9-3d8680f28f9b",
-    "location": "Cincinnati, OH · Georgia",
-    "locations": [
-      "Cincinnati, OH",
-      "Georgia"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [
+      "Python",
+      "Java",
       "SQL",
-      "Snowflake",
-      "Airflow",
-      "dbt",
+      "BigQuery",
       "AWS",
+      "Google Cloud",
       "Terraform",
-      "PySpark",
-      "Databricks",
-      "Kafka",
-      "observability"
+      "CI/CD",
+      "distributed systems"
     ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$23B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-15T20:49:18.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:b35d7e7b-6ffd-466e-bf19-0675d84f977a",
-    "companyId": "company_8a89bea6611f3e4a492f67ac79d30279",
-    "company": "Chewy",
-    "companyDomain": "chewy.com",
-    "role": "Business Intelligence Engineer II - Fulfillment Operations",
-    "applyUrl": "https://www.landed.jobs/jobs/b35d7e7b-6ffd-466e-bf19-0675d84f977a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab35d7e7b-6ffd-466e-bf19-0675d84f977a",
-    "location": "Clayton, IN",
-    "locations": [
-      "Clayton, IN"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "SQL",
-      "dbt",
-      "Snowflake",
-      "LLMs",
-      "Python",
-      "Tableau"
-    ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:60f9c9f6-83cb-4bf1-a60d-0301932ad03f",
-    "companyId": "company_ff5ad0cf448833958ae8a75a7fab75c9",
-    "company": "BILL",
-    "companyDomain": "bill.com",
-    "role": "Senior Data & AI Automation Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/60f9c9f6-83cb-4bf1-a60d-0301932ad03f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A60f9c9f6-83cb-4bf1-a60d-0301932ad03f",
+    "dedupeKey": "job:cc35f188-6c16-4c5f-9477-9ef04fad0e05",
+    "companyId": "company_9db839c3cd64a75865cca01a6fa9df17",
+    "company": "Cherokee Federal",
+    "companyDomain": "cherokee-federal.com",
+    "role": "AWS Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cc35f188-6c16-4c5f-9477-9ef04fad0e05?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Acc35f188-6c16-4c5f-9477-9ef04fad0e05",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -4881,136 +4749,1577 @@
     "family": "data_engineering",
     "level": "senior",
     "skills": [
-      "Airflow",
-      "dbt",
-      "Salesforce",
-      "AI agents"
+      "AWS",
+      "CI/CD",
+      "Salesforce"
     ],
-    "posted": "2026-11-23T22:05:19.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$4.5B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-15T19:36:55.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:9dd68916-3bbf-4ddc-9aff-8a9e6af3d294",
-    "companyId": "company_cbda575be3b47ecf1820206aad09399b",
-    "company": "Braze",
-    "companyDomain": "braze.com",
-    "role": "Senior Analytics Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/9dd68916-3bbf-4ddc-9aff-8a9e6af3d294?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A9dd68916-3bbf-4ddc-9aff-8a9e6af3d294",
-    "location": "Austin, TX · New York City, NY",
+    "dedupeKey": "job:04ae8746-0bf7-4dae-a066-3b28d0b035cc",
+    "companyId": "company_0bbb9608aeed76666ea865dcf95ab07e",
+    "company": "Concept Plus",
+    "companyDomain": "conceptplus.com",
+    "role": "ETL / Oracle Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/04ae8746-0bf7-4dae-a066-3b28d0b035cc?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A04ae8746-0bf7-4dae-a066-3b28d0b035cc",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Austin, TX",
-      "New York City, NY"
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "AWS"
+    ],
+    "posted": "2026-12-15T18:50:45.261Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:25f6725e-26ff-4ed0-aa93-570e0f9688f8",
+    "companyId": "company_b08078e4e5816d937af5ea58ed6b5414",
+    "company": "SIXT",
+    "companyDomain": "sixt.jobs",
+    "role": "Senior Quantitative Analyst - Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/25f6725e-26ff-4ed0-aa93-570e0f9688f8?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A25f6725e-26ff-4ed0-aa93-570e0f9688f8",
+    "location": "Fort Lauderdale, FL",
+    "locations": [
+      "Fort Lauderdale, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Tableau"
+    ],
+    "posted": "2026-12-15T18:03:36.721Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cea0b2cf-7c0d-4d3d-b70d-55d9a5fef5fb",
+    "companyId": "company_9db839c3cd64a75865cca01a6fa9df17",
+    "company": "Cherokee Federal",
+    "companyDomain": "cherokee-federal.com",
+    "role": "Senior Database Administrator",
+    "applyUrl": "https://www.landed.jobs/jobs/cea0b2cf-7c0d-4d3d-b70d-55d9a5fef5fb?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Acea0b2cf-7c0d-4d3d-b70d-55d9a5fef5fb",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-15T15:37:39.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:787a5bba-d70a-4350-9916-5423564400a3",
+    "companyId": "company_0ddd57523d9ea3b7f61725129fa26a8f",
+    "company": "EXL",
+    "companyDomain": "exlservice.com",
+    "role": "AWS Lead Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/787a5bba-d70a-4350-9916-5423564400a3?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A787a5bba-d70a-4350-9916-5423564400a3",
+    "location": "Jersey City, NJ",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "PySpark",
+      "AWS",
+      "microservices",
+      "CI/CD"
+    ],
+    "posted": "2026-12-15T13:33:43.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:90956adc-eb81-46d3-9c1f-955991348721",
+    "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
+    "company": "Steampunk",
+    "companyDomain": "steampunk.com",
+    "role": "Senior Data Engineer - Databricks",
+    "applyUrl": "https://www.landed.jobs/jobs/90956adc-eb81-46d3-9c1f-955991348721?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A90956adc-eb81-46d3-9c1f-955991348721",
+    "location": "McLean, VA",
+    "locations": [
+      "McLean, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks"
+    ],
+    "posted": "2026-12-15T12:13:48.420Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:65d5c0d8-eada-45cf-86fc-b60ec22be4b7",
+    "companyId": "company_cead98909ace796fe8ee093827387dbb",
+    "company": "Volantsoft",
+    "companyDomain": "volantsoft.com",
+    "role": "Database Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/65d5c0d8-eada-45cf-86fc-b60ec22be4b7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A65d5c0d8-eada-45cf-86fc-b60ec22be4b7",
+    "location": "Raleigh, NC",
+    "locations": [
+      "Raleigh, NC"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-15T03:32:21.062Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2bd82abd-4b61-4d49-8ed5-63b2732e63f4",
+    "companyId": "company_f62f13f6c443024b1a9f97a566baf6f8",
+    "company": "Donato Technologies, Inc.",
+    "companyDomain": "donatotech.net",
+    "role": "BM INFOSPHERE MDM CONSULTANT WITH AWS CLOUD EXP",
+    "applyUrl": "https://www.landed.jobs/jobs/2bd82abd-4b61-4d49-8ed5-63b2732e63f4?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2bd82abd-4b61-4d49-8ed5-63b2732e63f4",
+    "location": "Albany, NY",
+    "locations": [
+      "Albany, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "AWS",
+      "CI/CD",
+      "Python",
+      "Java"
+    ],
+    "posted": "2026-12-15T03:05:32.278Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b8f731a5-04f0-4108-a9e4-4232afdf8a36",
+    "companyId": "company_f62f13f6c443024b1a9f97a566baf6f8",
+    "company": "Donato Technologies, Inc.",
+    "companyDomain": "donatotech.net",
+    "role": "SENIOR TABLEAU CLOUD PLATFORM ADMINISTRATOR",
+    "applyUrl": "https://www.landed.jobs/jobs/b8f731a5-04f0-4108-a9e4-4232afdf8a36?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab8f731a5-04f0-4108-a9e4-4232afdf8a36",
+    "location": "Albany, NY",
+    "locations": [
+      "Albany, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "TABLEAU",
+      "CI/CD",
+      "Snowflake",
+      "Python",
+      "Java"
+    ],
+    "posted": "2026-12-15T03:05:32.278Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e53dfcec-8040-4480-a828-e01234c3a47b",
+    "companyId": "company_113bafee96c073969df1965f077c4edd",
+    "company": "Centillion Infotech LLC",
+    "companyDomain": "centillioninfotech.com",
+    "role": "Kafka Admin",
+    "applyUrl": "https://www.landed.jobs/jobs/e53dfcec-8040-4480-a828-e01234c3a47b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ae53dfcec-8040-4480-a828-e01234c3a47b",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "data_engineering",
     "level": "senior",
     "skills": [
-      "Braze",
-      "go",
-      "dbt",
-      "Snowflake",
-      "AI agents"
+      "Kafka",
+      "microservices",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker"
     ],
-    "posted": "2026-11-23T21:25:49.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.8B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-15T02:24:41.490Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:f954234c-b0ba-41c9-8526-7fdd3337ecca",
-    "companyId": "company_cbda575be3b47ecf1820206aad09399b",
-    "company": "Braze",
-    "companyDomain": "braze.com",
-    "role": "Senior Analytics Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/f954234c-b0ba-41c9-8526-7fdd3337ecca?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Af954234c-b0ba-41c9-8526-7fdd3337ecca",
-    "location": "Chicago, IL · New York City, NY",
+    "dedupeKey": "job:2394e26d-c080-4937-93d8-1dfd74930e0a",
+    "companyId": "company_76d453969758b65fa77db4e55178d8d5",
+    "company": "iQuasar LLC",
+    "companyDomain": "iquasar.com",
+    "role": "Expert GIS Database Administrator",
+    "applyUrl": "https://www.landed.jobs/jobs/2394e26d-c080-4937-93d8-1dfd74930e0a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2394e26d-c080-4937-93d8-1dfd74930e0a",
+    "location": "Ft. Bragg, NC, US",
     "locations": [
-      "Chicago, IL",
-      "New York City, NY"
+      "Ft. Bragg, NC, US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T02:17:42.292Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:4fe36931-1054-4bf8-a01f-94b56dd0a906",
+    "companyId": "company_7e3f8d4e775ce8d7c3b53a9353e11600",
+    "company": "EITAcies",
+    "companyDomain": "eitacies.com",
+    "role": "SQL Server Lead Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/4fe36931-1054-4bf8-a01f-94b56dd0a906?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4fe36931-1054-4bf8-a01f-94b56dd0a906",
+    "location": "Pontiac, MI",
+    "locations": [
+      "Pontiac, MI"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Braze",
-      "go",
-      "dbt",
-      "Snowflake",
-      "AI agents"
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-15T02:12:36.759Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:52cc8cf9-1c19-4cbe-89ea-9e977e6dc9a0",
+    "companyId": "company_fef9f621a80b7345926ab700483fa24e",
+    "company": "Infoblox",
+    "companyDomain": "infoblox.com",
+    "role": "Senior Manager, Data Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/52cc8cf9-1c19-4cbe-89ea-9e977e6dc9a0?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A52cc8cf9-1c19-4cbe-89ea-9e977e6dc9a0",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
     ],
-    "posted": "2026-11-23T21:25:46.000Z",
-    "companyTier": "B",
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "continuous integration",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:fb08dc08-5542-4f07-bfd3-ae72f60ae95e",
+    "companyId": "company_c7f9b673780a2e3a28307ba111607991",
+    "company": "Ciena",
+    "companyDomain": "ciena.com",
+    "role": "Director, Enterprise Data Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/fb08dc08-5542-4f07-bfd3-ae72f60ae95e?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Afb08dc08-5542-4f07-bfd3-ae72f60ae95e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Baltimore, MD",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "director",
+    "skills": [
+      "dbt",
+      "CI/CD",
+      "observability"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$2.8B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:4fd9ff20-dd5e-4381-8f1d-206cffd1563a",
-    "companyId": "company_cbda575be3b47ecf1820206aad09399b",
-    "company": "Braze",
-    "companyDomain": "braze.com",
-    "role": "Senior Analytics Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/4fd9ff20-dd5e-4381-8f1d-206cffd1563a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4fd9ff20-dd5e-4381-8f1d-206cffd1563a",
-    "location": "Toronto, Canada · New York City, NY",
+    "dedupeKey": "job:4d9d8435-e83d-4fcc-9dc6-62277e17784c",
+    "companyId": "company_0ddd57523d9ea3b7f61725129fa26a8f",
+    "company": "EXL",
+    "companyDomain": "exlservice.com",
+    "role": "Assistant Vice President",
+    "applyUrl": "https://www.landed.jobs/jobs/4d9d8435-e83d-4fcc-9dc6-62277e17784c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4d9d8435-e83d-4fcc-9dc6-62277e17784c",
+    "location": "Hartford, CT",
     "locations": [
-      "Toronto, Canada",
-      "New York City, NY"
+      "Hartford, CT"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "data_engineering",
-    "level": "senior",
+    "level": "vp",
     "skills": [
-      "Braze",
-      "go",
-      "dbt",
-      "Snowflake",
-      "AI agents"
+      "BigQuery",
+      "Python",
+      "SQL",
+      "LLM",
+      "RAG"
     ],
-    "posted": "2026-11-23T21:25:44.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.8B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-14T22:11:11.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:c61ce581-723f-4b5f-abd9-45e68ac2d9ea",
-    "companyId": "company_cbda575be3b47ecf1820206aad09399b",
-    "company": "Braze",
-    "companyDomain": "braze.com",
-    "role": "Senior Analytics Engineer I",
-    "applyUrl": "https://www.landed.jobs/jobs/c61ce581-723f-4b5f-abd9-45e68ac2d9ea?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac61ce581-723f-4b5f-abd9-45e68ac2d9ea",
+    "dedupeKey": "job:fff98068-c16e-43f7-acd1-5b01e8e35297",
+    "companyId": "company_8b81928d4791e59fe1f86051c28c71d7",
+    "company": "GM Financial",
+    "companyDomain": "gmfinancial.com",
+    "role": "Data Engineer II",
+    "applyUrl": "https://www.landed.jobs/jobs/fff98068-c16e-43f7-acd1-5b01e8e35297?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Afff98068-c16e-43f7-acd1-5b01e8e35297",
+    "location": "Dallas, TX · Arlington, TX",
+    "locations": [
+      "Dallas, TX",
+      "Arlington, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "REST APIs",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Python",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T21:36:06.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bf39461f-9035-4db2-beaf-5d94c6466960",
+    "companyId": "company_8670e5b6b6902f157f02e23c7ebe1f34",
+    "company": "Clear Street",
+    "companyDomain": "clearstreet.io",
+    "role": "Software Engineer - Market Data",
+    "applyUrl": "https://www.landed.jobs/jobs/bf39461f-9035-4db2-beaf-5d94c6466960?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Abf39461f-9035-4db2-beaf-5d94c6466960",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
     ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "distributed systems"
+    ],
+    "posted": "2026-12-14T21:31:09.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:cab23e90-9b9d-4f0e-8401-2f3772ab67a5",
+    "companyId": "company_b9bb4fef05e72f6773ccfba7539b563a",
+    "company": "Public Storage",
+    "companyDomain": "publicstorage.com",
+    "role": "Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cab23e90-9b9d-4f0e-8401-2f3772ab67a5?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Acab23e90-9b9d-4f0e-8401-2f3772ab67a5",
+    "location": "Burbank, CA",
+    "locations": [
+      "Burbank, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "BigQuery",
+      "dbt",
+      "Airflow",
+      "SQL",
+      "Python",
+      "Snowflake",
+      "Databricks",
+      "Google Cloud",
+      "Kafka",
+      "Kubernetes",
+      "Docker",
+      "Terraform"
+    ],
+    "posted": "2026-12-14T21:22:42.058Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:48e41394-978a-4ef7-8aae-ce251593ed2b",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Data Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/48e41394-978a-4ef7-8aae-ce251593ed2b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A48e41394-978a-4ef7-8aae-ce251593ed2b",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "observability",
+      "AWS",
+      "Azure",
+      "Python",
+      "Java",
+      "Scala",
+      "SQL",
+      "Kafka",
+      "Spark",
+      "BigQuery",
+      "Google Cloud"
+    ],
+    "posted": "2026-12-14T21:14:43.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1dd290a2-825f-4dd7-abda-1940be384d22",
+    "companyId": "company_4db4cb5348cd111d9b2e6707973704ab",
+    "company": "Aypa Power",
+    "companyDomain": "aypa.com",
+    "role": "Senior Manager, Operations Technology",
+    "applyUrl": "https://www.landed.jobs/jobs/1dd290a2-825f-4dd7-abda-1940be384d22?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1dd290a2-825f-4dd7-abda-1940be384d22",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-14T20:20:14.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:241c0283-3553-49d5-9f29-c3e4fce4ea92",
+    "companyId": "company_b55fc24983d4401a4570fdd37063848d",
+    "company": "Certus",
+    "companyDomain": "tpctraining.com",
+    "role": "Data Reliability Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/241c0283-3553-49d5-9f29-c3e4fce4ea92?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A241c0283-3553-49d5-9f29-c3e4fce4ea92",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Charlotte, NC"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "Azure",
+      "CI/CD",
+      "monitoring and alerting"
+    ],
+    "posted": "2026-12-14T19:28:10.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c3338e78-a283-40ea-9917-ba04d5b44552",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c3338e78-a283-40ea-9917-ba04d5b44552?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac3338e78-a283-40ea-9917-ba04d5b44552",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "SQL",
+      "Spark",
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "Google Cloud",
+      "Kafka",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T18:47:43.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:cb7a81f2-dce3-4224-a87b-3afa9918a549",
+    "companyId": "company_cdb6dfea2217cc2b7914aaef792b1c42",
+    "company": "Gridware",
+    "companyDomain": "gridware.io",
+    "role": "Software Engineer, Data Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/cb7a81f2-dce3-4224-a87b-3afa9918a549?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Acb7a81f2-dce3-4224-a87b-3afa9918a549",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "Airflow",
+      "CI/CD",
+      "Python",
+      "Java",
+      "Go",
+      "Rust",
+      "SQL",
+      "Kafka",
+      "AWS",
+      "Kubernetes",
+      "Spark",
+      "DBT"
+    ],
+    "posted": "2026-12-14T18:08:36.367Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "YC W21",
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:10364ef0-54eb-4885-a854-5e6f4b536ec7",
+    "companyId": "company_d042afd824cee85ce9f82f2310669fbf",
+    "company": "iFIT",
+    "companyDomain": "ifit.com",
+    "role": "Director, Data & Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/10364ef0-54eb-4885-a854-5e6f4b536ec7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A10364ef0-54eb-4885-a854-5e6f4b536ec7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "director",
+    "skills": [
+      "Snowflake",
+      "dbt",
+      "Tableau"
+    ],
+    "posted": "2026-12-14T18:06:02.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6d36d2ff-77b3-4380-81d3-3a208a793348",
+    "companyId": "company_2d2ee8930476f09380d406d5cf7828fa",
+    "company": "Dell Technologies",
+    "companyDomain": "dell.com",
+    "role": "Senior Consultant, Data Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/6d36d2ff-77b3-4380-81d3-3a208a793348?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6d36d2ff-77b3-4380-81d3-3a208a793348",
+    "location": "Round Rock, TX",
+    "locations": [
+      "Round Rock, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Spark",
+      "Airflow",
+      "observability"
+    ],
+    "posted": "2026-12-14T18:03:27.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:59a553a8-4371-46a9-b812-f40cf1baa33c",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Full Stack Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/59a553a8-4371-46a9-b812-f40cf1baa33c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A59a553a8-4371-46a9-b812-f40cf1baa33c",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
     "remote": "hybrid",
     "region": "us",
     "family": "data_engineering",
     "level": "senior",
     "skills": [
-      "Braze",
-      "go",
-      "dbt",
-      "Snowflake",
-      "AI agents"
+      "BigQuery",
+      "Google Cloud",
+      "Python",
+      "Java",
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "microservices"
     ],
-    "posted": "2026-11-23T21:25:41.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-14T17:35:32.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:73b960aa-5941-44d7-8155-302d993bac23",
+    "companyId": "company_3df3450b2a6991d53cc3521c8b668acf",
+    "company": "GEM Technologies, Inc.",
+    "companyDomain": "gemtechnologiesinc.com",
+    "role": "Sr. Databricks Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/73b960aa-5941-44d7-8155-302d993bac23?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A73b960aa-5941-44d7-8155-302d993bac23",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Los Alamos, NM"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks",
+      "SQL",
+      "Spark",
+      "Kafka",
+      "Python",
+      "CI/CD",
+      "Terraform",
+      "Tableau",
+      "Power BI",
+      "Vector Search",
+      "Model Serving"
+    ],
+    "posted": "2026-12-14T17:19:41.823Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:fe0a134e-c1fe-4e42-948b-9600f96ee992",
+    "companyId": "company_3df3450b2a6991d53cc3521c8b668acf",
+    "company": "GEM Technologies, Inc.",
+    "companyDomain": "gemtechnologiesinc.com",
+    "role": "Databricks Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/fe0a134e-c1fe-4e42-948b-9600f96ee992?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Afe0a134e-c1fe-4e42-948b-9600f96ee992",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Los Alamos, NM"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "SQL",
+      "PySpark",
+      "Databricks",
+      "Python",
+      "Snowflake",
+      "BigQuery",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-14T17:14:17.063Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:eced68f6-b0c8-4628-ac8d-bd748eb5ede2",
+    "companyId": "company_5b3eed260914635e2a25dec4221a53a6",
+    "company": "iCapital",
+    "companyDomain": "icapitalnetwork.com",
+    "role": "Analytics Engineer - Assistant Vice President",
+    "applyUrl": "https://www.landed.jobs/jobs/eced68f6-b0c8-4628-ac8d-bd748eb5ede2?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aeced68f6-b0c8-4628-ac8d-bd748eb5ede2",
+    "location": "Salt Lake City, UT",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "vp",
+    "skills": [
+      "Snowflake",
+      "SQL",
+      "Python",
+      "Airflow",
+      "dbt",
+      "Tableau",
+      "Looker",
+      "Power BI"
+    ],
+    "posted": "2026-12-14T17:05:33.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5f2a5c40-11fe-41ce-851f-dbc2112fb137",
+    "companyId": "company_5b3eed260914635e2a25dec4221a53a6",
+    "company": "iCapital",
+    "companyDomain": "icapitalnetwork.com",
+    "role": "Analytics Engineer - Associate",
+    "applyUrl": "https://www.landed.jobs/jobs/5f2a5c40-11fe-41ce-851f-dbc2112fb137?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A5f2a5c40-11fe-41ce-851f-dbc2112fb137",
+    "location": "Salt Lake City, UT",
+    "locations": [
+      "Salt Lake City, UT"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "Snowflake",
+      "Python",
+      "SQL",
+      "dbt",
+      "Tableau",
+      "Airflow",
+      "Looker",
+      "Power BI"
+    ],
+    "posted": "2026-12-14T17:03:24.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8c77051b-d663-4f18-aefa-14943c53c4f2",
+    "companyId": "company_5b3eed260914635e2a25dec4221a53a6",
+    "company": "iCapital",
+    "companyDomain": "icapitalnetwork.com",
+    "role": "Data Analytics Engineer - Vice President",
+    "applyUrl": "https://www.landed.jobs/jobs/8c77051b-d663-4f18-aefa-14943c53c4f2?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A8c77051b-d663-4f18-aefa-14943c53c4f2",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "vp",
+    "skills": [
+      "Snowflake",
+      "SQL",
+      "Python",
+      "Airflow",
+      "dbt",
+      "Tableau",
+      "Looker",
+      "Power BI"
+    ],
+    "posted": "2026-12-14T16:52:32.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6fc08152-3d96-4bdd-9f46-74054c8219e1",
+    "companyId": "company_029d270466b57437fd378f43c7340c30",
+    "company": "SOSi",
+    "companyDomain": "sosi.com",
+    "role": "Data Governance Specialist-WO-004",
+    "applyUrl": "https://www.landed.jobs/jobs/6fc08152-3d96-4bdd-9f46-74054c8219e1?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6fc08152-3d96-4bdd-9f46-74054c8219e1",
+    "location": "Doral, FL",
+    "locations": [
+      "Doral, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-14T16:29:55.734Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1ed5d494-7d54-4ad9-be51-b57d8137e4d0",
+    "companyId": "company_2738443205bc2904a40c104de237fe80",
+    "company": "Robots & Pencils",
+    "companyDomain": "robotsandpencils.com",
+    "role": "Staff Data Engineer - Semantic Layer/Ontology",
+    "applyUrl": "https://www.landed.jobs/jobs/1ed5d494-7d54-4ad9-be51-b57d8137e4d0?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1ed5d494-7d54-4ad9-be51-b57d8137e4d0",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "AWS"
+    ],
+    "posted": "2026-12-14T16:24:13.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$2.8B valuation",
-      "Public"
+      "Seed"
     ]
+  },
+  {
+    "dedupeKey": "job:9cdea940-ee82-4731-bbf1-05e7be22b9f2",
+    "companyId": "company_490b9668732e58a52141cecc6f6f2c6e",
+    "company": "N-Power Medicine",
+    "companyDomain": "npowermedicine.com",
+    "role": "Clinical Dataset Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/9cdea940-ee82-4731-bbf1-05e7be22b9f2?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A9cdea940-ee82-4731-bbf1-05e7be22b9f2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Remote"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T15:44:04.234Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:13e7198b-cd77-4006-9596-6489a360e1a4",
+    "companyId": "company_10f38c5191ae41bda5e94419f8cea32e",
+    "company": "ENGIE",
+    "companyDomain": "engie.com",
+    "role": "Senior Data Engineer_ZUPM9Z",
+    "applyUrl": "https://www.landed.jobs/jobs/13e7198b-cd77-4006-9596-6489a360e1a4?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A13e7198b-cd77-4006-9596-6489a360e1a4",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-14T14:59:08.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:ecbee1c7-f112-4ad5-8170-bcaece688443",
+    "companyId": "company_0ddd57523d9ea3b7f61725129fa26a8f",
+    "company": "EXL",
+    "companyDomain": "exlservice.com",
+    "role": "Azure Lead Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ecbee1c7-f112-4ad5-8170-bcaece688443?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aecbee1c7-f112-4ad5-8170-bcaece688443",
+    "location": "🌐 Remote (Jersey, US)",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "SQL",
+      "PySpark",
+      "Databricks",
+      "Azure",
+      "Snowflake",
+      "DBT"
+    ],
+    "posted": "2026-12-14T13:20:18.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:09b9375d-15f0-4a73-a550-1b3d25a679fc",
+    "companyId": "company_119c033151b44e1ad00a71111daaec14",
+    "company": "Apex Service Partners",
+    "companyDomain": "apexservicepartners.com",
+    "role": "Data Engineer, Customer Data Platform",
+    "applyUrl": "https://www.landed.jobs/jobs/09b9375d-15f0-4a73-a550-1b3d25a679fc?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A09b9375d-15f0-4a73-a550-1b3d25a679fc",
+    "location": "Irving, TX",
+    "locations": [
+      "Irving, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-14T05:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1965d424-a09c-42c0-8512-a8b0e619675d",
+    "companyId": "company_b5d62f2056169711d6a415ed2978b5d1",
+    "company": "Riverside Research",
+    "companyDomain": "riversideresearch.org",
+    "role": "Enterprise Storage Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/1965d424-a09c-42c0-8512-a8b0e619675d?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1965d424-a09c-42c0-8512-a8b0e619675d",
+    "location": "Dayton, OH",
+    "locations": [
+      "Dayton, OH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "principal",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-14T05:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:3685d7a4-6a74-4438-b6b9-77ce6b5c78d6",
+    "companyId": "company_b176fc48afe276e1932fa017a2cecc3f",
+    "company": "Citizens Bank",
+    "companyDomain": "citizensbank.com",
+    "role": "Data Management Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/3685d7a4-6a74-4438-b6b9-77ce6b5c78d6?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A3685d7a4-6a74-4438-b6b9-77ce6b5c78d6",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-14T05:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e14aec52-24b0-4714-a1bf-6587f3c42507",
+    "companyId": "company_b176fc48afe276e1932fa017a2cecc3f",
+    "company": "Citizens Bank",
+    "companyDomain": "citizensbank.com",
+    "role": "Principal Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/e14aec52-24b0-4714-a1bf-6587f3c42507?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ae14aec52-24b0-4714-a1bf-6587f3c42507",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "principal",
+    "skills": [
+      "containers",
+      "Airflow"
+    ],
+    "posted": "2026-12-14T05:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:08c56ee0-7fca-4ecd-b735-1de1123218b7",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Snowflake Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/08c56ee0-7fca-4ecd-b735-1de1123218b7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A08c56ee0-7fca-4ecd-b735-1de1123218b7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "Snowflake",
+      "SQL"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1585c12f-b7e0-4c73-b093-2d838a3201c7",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "ETL Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/1585c12f-b7e0-4c73-b093-2d838a3201c7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1585c12f-b7e0-4c73-b093-2d838a3201c7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Frisco, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1b9347a6-ab55-46fb-a54e-27ee9e8bad82",
+    "companyId": "company_801c78c7f337d46cb9563808a2ea34a6",
+    "company": "Coventek Inc",
+    "companyDomain": "coventek.com",
+    "role": "ETL Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/1b9347a6-ab55-46fb-a54e-27ee9e8bad82?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1b9347a6-ab55-46fb-a54e-27ee9e8bad82",
+    "location": "🌐 Remote (US)",
+    "locations": [],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1ef90dd3-ea2a-4d2e-a708-3afddd505747",
+    "companyId": "company_ed39232f954e6c2edb7e9807ce719fc1",
+    "company": "CLA",
+    "companyDomain": "claconnect.com",
+    "role": "Lead Databricks Platform Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/1ef90dd3-ea2a-4d2e-a708-3afddd505747?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1ef90dd3-ea2a-4d2e-a708-3afddd505747",
+    "location": "Austin, TX +6",
+    "locations": [
+      "Austin, TX",
+      "Nashville, TN",
+      "Greenville, SC",
+      "Atlanta, GA",
+      "San Antonio, TX",
+      "Naples, FL",
+      "Dallas, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks",
+      "Azure",
+      "Terraform",
+      "CI/CD",
+      "SQL",
+      "Spark"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:21e5a56c-9b8b-4ac1-9125-267322e3fad4",
+    "companyId": "company_a92a1575eac9b6549d2050405c313919",
+    "company": "State of North Carolina",
+    "companyDomain": "nc.gov",
+    "role": "Senior Integration Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/21e5a56c-9b8b-4ac1-9125-267322e3fad4?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A21e5a56c-9b8b-4ac1-9125-267322e3fad4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2a779c28-be98-4a2a-9a07-6d6033b5186b",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Lead Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2a779c28-be98-4a2a-9a07-6d6033b5186b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2a779c28-be98-4a2a-9a07-6d6033b5186b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Edison, NJ"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "Scala",
+      "SQL",
+      "Spark"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:3b73d936-078f-4e67-811a-bffb1a1c752c",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Databricks Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/3b73d936-078f-4e67-811a-bffb1a1c752c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A3b73d936-078f-4e67-811a-bffb1a1c752c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Fremont, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Databricks",
+      "Python",
+      "Scala",
+      "SQL",
+      "Spark"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:44f14f27-167d-4f28-a8ed-c5a50e92afe7",
+    "companyId": "company_2546fb2953c3c536bd86a2e8eb12664f",
+    "company": "Parsons Corporation",
+    "companyDomain": "parsons.com",
+    "role": "Data Engineer - Senior",
+    "applyUrl": "https://www.landed.jobs/jobs/44f14f27-167d-4f28-a8ed-c5a50e92afe7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A44f14f27-167d-4f28-a8ed-c5a50e92afe7",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:47fb869d-5a46-4af5-adf5-e6276509e458",
+    "companyId": "company_ff06c94f81492a238719bb65471fbd32",
+    "company": "Usbank",
+    "companyDomain": "usbank.com",
+    "role": "Data Storage Specialist Sr",
+    "applyUrl": "https://www.landed.jobs/jobs/47fb869d-5a46-4af5-adf5-e6276509e458?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A47fb869d-5a46-4af5-adf5-e6276509e458",
+    "location": "Saint Paul, MN +6",
+    "locations": [
+      "Saint Paul, MN",
+      "Atlanta, GA",
+      "Hopkins, MN",
+      "Chicago, IL",
+      "Gresham, OR",
+      "Brookfield, WI",
+      "Irving, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Distributed Systems"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:56549026-c4bc-41da-aa4d-65d56a911204",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Data Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/56549026-c4bc-41da-aa4d-65d56a911204?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A56549026-c4bc-41da-aa4d-65d56a911204",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Edison, NJ"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:56f9408b-038c-4ea5-974e-da1fbaf228aa",
+    "companyId": "company_b80adb10bd15031f6ad84148b0758194",
+    "company": "Proactive Technology Management",
+    "companyDomain": "proactivemgmt.com",
+    "role": "Senior Data Engineer - Multi-ERP Data Harmonization for S&OP",
+    "applyUrl": "https://www.landed.jobs/jobs/56f9408b-038c-4ea5-974e-da1fbaf228aa?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A56f9408b-038c-4ea5-974e-da1fbaf228aa",
+    "location": "Royal Oak, MI",
+    "locations": [
+      "Royal Oak, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Spark",
+      "Databricks",
+      "Azure"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:58cf30ca-1254-4bc7-97df-220be3eb5b45",
+    "companyId": "company_efeb9d0d02f1df40d0c537b3ff1f30e4",
+    "company": "Availity",
+    "companyDomain": "availity.com",
+    "role": "Clinical Informatician, FHIR Specialist (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/58cf30ca-1254-4bc7-97df-220be3eb5b45?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A58cf30ca-1254-4bc7-97df-220be3eb5b45",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:760e4a2d-6a9a-4204-9bdc-bef4bc3b3cde",
+    "companyId": "company_2fdf2edb538d809baa4959b947802dc8",
+    "company": "Brown Brothers Harriman & Co",
+    "companyDomain": "bbh.com",
+    "role": "Sr Database Administrator - DB2 zOS",
+    "applyUrl": "https://www.landed.jobs/jobs/760e4a2d-6a9a-4204-9bdc-bef4bc3b3cde?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A760e4a2d-6a9a-4204-9bdc-bef4bc3b3cde",
+    "location": "Jersey City, NJ",
+    "locations": [
+      "Jersey City, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Java",
+      "go"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9946c3f0-fedc-46cb-a254-498229ad4028",
+    "companyId": "company_56ea76b8222484f4064cb8e0bedd55e3",
+    "company": "Empower",
+    "companyDomain": "empower.com",
+    "role": "DB Implementation Consultant",
+    "applyUrl": "https://www.landed.jobs/jobs/9946c3f0-fedc-46cb-a254-498229ad4028?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A9946c3f0-fedc-46cb-a254-498229ad4028",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:aa4f5d29-6f9d-4d04-a5f9-d4ca9e2caf83",
+    "companyId": "company_f7a18b9127406156ebddc7043218e89e",
+    "company": "Shirley Ryan AbilityLab",
+    "companyDomain": "sralab.org",
+    "role": "Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/aa4f5d29-6f9d-4d04-a5f9-d4ca9e2caf83?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aaa4f5d29-6f9d-4d04-a5f9-d4ca9e2caf83",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "Snowflake",
+      "AWS",
+      "RESTful APIs"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b784d60e-98de-49a4-9b46-0b00b0dfd067",
+    "companyId": "company_ff06c94f81492a238719bb65471fbd32",
+    "company": "Usbank",
+    "companyDomain": "usbank.com",
+    "role": "Sr. Data Engineer / Software Engineer -Technology Health Analytics & Automation",
+    "applyUrl": "https://www.landed.jobs/jobs/b784d60e-98de-49a4-9b46-0b00b0dfd067?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab784d60e-98de-49a4-9b46-0b00b0dfd067",
+    "location": "Hopkins, MN · Irving, TX",
+    "locations": [
+      "Hopkins, MN",
+      "Irving, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Power BI",
+      "prompting",
+      "AI agents",
+      "CI/CD"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b9f9ffc3-f263-41ed-a2fe-4c020895de7b",
+    "companyId": "company_f4ee421b331f6bbb1be6ff9b0103e078",
+    "company": "Lentech Inc.",
+    "companyDomain": "lentechinc.com",
+    "role": "Senior Power Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/b9f9ffc3-f263-41ed-a2fe-4c020895de7b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab9f9ffc3-f263-41ed-a2fe-4c020895de7b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Mobile, AL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Power BI"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bbbf008f-f0d2-401a-a9d3-aca31fb69d97",
+    "companyId": "company_d559491615b5189d7f6a9d892e2c5fb5",
+    "company": "Invenergy",
+    "companyDomain": "invenergy.com",
+    "role": "Intern, Data Engineering (Operations Engineering)",
+    "applyUrl": "https://www.landed.jobs/jobs/bbbf008f-f0d2-401a-a9d3-aca31fb69d97?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Abbbf008f-f0d2-401a-a9d3-aca31fb69d97",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "intern",
+    "skills": [
+      "Python",
+      "SQL",
+      "Databricks"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c64953f5-10f7-47b2-8f1f-880b2a801764",
+    "companyId": "company_cd9e59f55bc83154199e9cb944073b4a",
+    "company": "MetaPhase",
+    "companyDomain": "metaphaseconsulting.com",
+    "role": "Junior Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c64953f5-10f7-47b2-8f1f-880b2a801764?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac64953f5-10f7-47b2-8f1f-880b2a801764",
+    "location": "Washington, D.C., DC",
+    "locations": [
+      "Washington, D.C., DC"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "entry",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Power BI",
+      "Google Cloud"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c708cdde-9614-4cd4-aa85-acbb2dead942",
+    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
+    "company": "The Aerospace Corporation",
+    "companyDomain": "aerospace.org",
+    "role": "Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c708cdde-9614-4cd4-aa85-acbb2dead942?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac708cdde-9614-4cd4-aa85-acbb2dead942",
+    "location": "El Segundo, CA",
+    "locations": [
+      "El Segundo, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d3e0f459-6745-4fa1-85bd-40786c4c1307",
+    "companyId": "company_e260d18192c0ac406d0dd158b50e8704",
+    "company": "American Century Investments",
+    "companyDomain": "americancentury.com",
+    "role": "Architect Sr. Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/d3e0f459-6745-4fa1-85bd-40786c4c1307?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad3e0f459-6745-4fa1-85bd-40786c4c1307",
+    "location": "Kansas City, MO",
+    "locations": [
+      "Kansas City, MO"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "SQL",
+      "Snowflake",
+      "Python",
+      "AWS",
+      "CI/CD",
+      "Salesforce",
+      "Infrastructure as Code"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d3f580ef-ee82-4db7-9bdc-f57c02a2ec7f",
+    "companyId": "company_ed39232f954e6c2edb7e9807ce719fc1",
+    "company": "CLA",
+    "companyDomain": "claconnect.com",
+    "role": "Databricks Platform Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/d3f580ef-ee82-4db7-9bdc-f57c02a2ec7f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad3f580ef-ee82-4db7-9bdc-f57c02a2ec7f",
+    "location": "Dallas, TX +7",
+    "locations": [
+      "Dallas, TX",
+      "Orlando, FL",
+      "Houston, TX",
+      "Milwaukee, WI",
+      "Atlanta, GA",
+      "Phoenix, AZ",
+      "Hudson, WI",
+      "Oconomowoc, WI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "mid",
+    "skills": [
+      "Databricks",
+      "Azure",
+      "Terraform",
+      "CI/CD",
+      "Python",
+      "observability"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:10d8c69c-180f-4474-aa77-12ff6af89174",
+    "companyId": "company_79c5e8c09b485400c496539aae97a725",
+    "company": "Incedo",
+    "companyDomain": "incedoinc.com",
+    "role": "Data Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/10d8c69c-180f-4474-aa77-12ff6af89174?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A10d8c69c-180f-4474-aa77-12ff6af89174",
+    "location": "New Jersey, NJ",
+    "locations": [
+      "New Jersey, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "AWS",
+      "Spark"
+    ],
+    "posted": "2026-12-13T23:50:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:01d78cf4-01d1-4edc-888f-6f5ac0eae95c",
@@ -5256,6 +6565,30 @@
       "Power BI"
     ],
     "posted": "2026-12-13T10:19:42.009Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a97206e8-b51b-47be-875b-701de2f23403",
+    "companyId": "company_514a81e6add555a45043cb9678abf820",
+    "company": "Allstate",
+    "companyDomain": "allstatecorporation.com",
+    "role": "Data Engineer Senior Consultant",
+    "applyUrl": "https://www.landed.jobs/jobs/a97206e8-b51b-47be-875b-701de2f23403?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aa97206e8-b51b-47be-875b-701de2f23403",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "SQL",
+      "Power BI"
+    ],
+    "posted": "2026-12-13T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -6601,31 +7934,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:1cc0aa3a-9821-4f10-9861-31552ef9a703",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "Data Warehouse Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/1cc0aa3a-9821-4f10-9861-31552ef9a703?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1cc0aa3a-9821-4f10-9861-31552ef9a703",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Scala",
-      "SQL",
-      "Spark"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:3c9ac309-3582-4930-a270-90c487240833",
     "companyId": "company_15c83332939f55ba7e6ef864a75f6155",
     "company": "ServBeyond Solutions",
@@ -6662,53 +7970,6 @@
     "family": "data_engineering",
     "level": "mid",
     "skills": [],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:469968fb-c5fb-405a-b112-293bbdcb6559",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "Data Modeler",
-    "applyUrl": "https://www.landed.jobs/jobs/469968fb-c5fb-405a-b112-293bbdcb6559?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A469968fb-c5fb-405a-b112-293bbdcb6559",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4dada919-ace6-4700-b1f1-3801a69beaea",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "SAP Datasphere Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/4dada919-ace6-4700-b1f1-3801a69beaea?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4dada919-ace6-4700-b1f1-3801a69beaea",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Lincoln, NE"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Scala",
-      "SQL",
-      "CI/CD"
-    ],
     "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
@@ -6941,1250 +8202,6 @@
     ],
     "posted": "2026-12-11T00:00:00.000Z",
     "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b1de33c7-feb4-42d8-acba-dd298c854428",
-    "companyId": "company_15d36a0e9faf7f2dd13ba478ac6b5115",
-    "company": "TIAA",
-    "companyDomain": "tiaa.org",
-    "role": "Lead Network Data & AI Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b1de33c7-feb4-42d8-acba-dd298c854428?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab1de33c7-feb4-42d8-acba-dd298c854428",
-    "location": "Charlotte, NC +4",
-    "locations": [
-      "Charlotte, NC",
-      "Iselin, NJ",
-      "Dallas, TX",
-      "New York City, NY",
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL",
-      "agentic workflows",
-      "observability",
-      "Power BI"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e4b9ac89-78f9-40a9-9362-a2296d0f0eee",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "Data Quality Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e4b9ac89-78f9-40a9-9362-a2296d0f0eee?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ae4b9ac89-78f9-40a9-9362-a2296d0f0eee",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e6d7bf80-c180-4a87-aeb6-613fe61a8610",
-    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
-    "company": "Brightvision",
-    "companyDomain": "brightvision.com",
-    "role": "Analytics Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/e6d7bf80-c180-4a87-aeb6-613fe61a8610?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ae6d7bf80-c180-4a87-aeb6-613fe61a8610",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Dallas–Fort Worth metroplex, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Scala",
-      "SQL",
-      "Spark"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f4644799-94d0-4be8-aa10-ae0639e933cc",
-    "companyId": "company_fbe5560e78ef8b65245e23de8673658e",
-    "company": "General Motors",
-    "companyDomain": "gm.com",
-    "role": "Senior Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f4644799-94d0-4be8-aa10-ae0639e933cc?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Af4644799-94d0-4be8-aa10-ae0639e933cc",
-    "location": "Austin, TX · Warren, MI",
-    "locations": [
-      "Austin, TX",
-      "Warren, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Scala",
-      "SQL",
-      "Spark",
-      "Kubernetes",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ddd475dd-2817-417c-9fdd-4345501570a9",
-    "companyId": "company_dfec45bbe1c6073930903a8f35f4bfe0",
-    "company": "Verndale",
-    "companyDomain": "verndale.com",
-    "role": "Data Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/ddd475dd-2817-417c-9fdd-4345501570a9?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Addd475dd-2817-417c-9fdd-4345501570a9",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Snowflake",
-      "Databricks",
-      "AWS",
-      "Azure",
-      "Python",
-      "Java",
-      "SQL",
-      "Spark",
-      "Airflow",
-      "dbt",
-      "Kubernetes",
-      "Docker"
-    ],
-    "posted": "2026-12-10T23:01:57.694Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ffb58def-70d4-4102-9fc7-62133019d841",
-    "companyId": "company_dfec45bbe1c6073930903a8f35f4bfe0",
-    "company": "Verndale",
-    "companyDomain": "verndale.com",
-    "role": "Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ffb58def-70d4-4102-9fc7-62133019d841?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Affb58def-70d4-4102-9fc7-62133019d841",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "SQL",
-      "Snowflake",
-      "BigQuery",
-      "Databricks",
-      "AWS",
-      "Azure",
-      "Kafka",
-      "Spark",
-      "Terraform"
-    ],
-    "posted": "2026-12-10T22:43:07.525Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f25a70a7-5f1f-4c0d-8b5d-012dc4037065",
-    "companyId": "company_556ff8c56292596f5ce22e88468f335f",
-    "company": "Tactile Medical",
-    "companyDomain": "tactilemedical.com",
-    "role": "Integration Engineer Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/f25a70a7-5f1f-4c0d-8b5d-012dc4037065?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Af25a70a7-5f1f-4c0d-8b5d-012dc4037065",
-    "location": "Minneapolis, MN",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "intern",
-    "skills": [
-      "Azure",
-      "DataDog",
-      "Python",
-      "Java",
-      "C#",
-      "SQL"
-    ],
-    "posted": "2026-12-10T22:32:43.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:58a58049-dcc7-4824-b929-b3e38377337a",
-    "companyId": "company_d89edd27fa7105188990709fc95368d1",
-    "company": "NetSage",
-    "companyDomain": "netsage.com",
-    "role": "Apache NiFi Systems Engineer-Mid",
-    "applyUrl": "https://www.landed.jobs/jobs/58a58049-dcc7-4824-b929-b3e38377337a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A58a58049-dcc7-4824-b929-b3e38377337a",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "Docker"
-    ],
-    "posted": "2026-12-10T21:36:39.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7671c7cf-5290-46fa-995e-f32399da7f2a",
-    "companyId": "company_d89edd27fa7105188990709fc95368d1",
-    "company": "NetSage",
-    "companyDomain": "netsage.com",
-    "role": "Apache NiFi Systems Engineer-Senior",
-    "applyUrl": "https://www.landed.jobs/jobs/7671c7cf-5290-46fa-995e-f32399da7f2a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A7671c7cf-5290-46fa-995e-f32399da7f2a",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "LLMs"
-    ],
-    "posted": "2026-12-10T21:34:46.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4563acd3-5aa8-46fa-b6a1-dcce59e9d2ef",
-    "companyId": "company_1ad4ed039b023ebe3b94f6cf67467a4b",
-    "company": "XTIVIA",
-    "companyDomain": "xtivia.com",
-    "role": "Senior SQL Server DBA",
-    "applyUrl": "https://www.landed.jobs/jobs/4563acd3-5aa8-46fa-b6a1-dcce59e9d2ef?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4563acd3-5aa8-46fa-b6a1-dcce59e9d2ef",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "AWS",
-      "Azure",
-      "PostgreSQL",
-      "MySQL"
-    ],
-    "posted": "2026-12-10T21:03:43.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d836da0b-8ebe-4b09-be49-884da8e7b1d8",
-    "companyId": "company_706933e40a7caa02dfc7be996047d94f",
-    "company": "Humble Robotics",
-    "companyDomain": "humblerobotics.ai",
-    "role": "Autonomy Engineer, Data - 2027 Internship",
-    "applyUrl": "https://www.landed.jobs/jobs/d836da0b-8ebe-4b09-be49-884da8e7b1d8?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad836da0b-8ebe-4b09-be49-884da8e7b1d8",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "intern",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-10T21:02:37.657Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:0a219bcf-d1d3-45da-a033-d949c06b2150",
-    "companyId": "company_eacd1c572507373687a22b7b8c3eb35e",
-    "company": "BPD",
-    "companyDomain": "bpdhealthcare.com",
-    "role": "Data Engineer, AI Enablement",
-    "applyUrl": "https://www.landed.jobs/jobs/0a219bcf-d1d3-45da-a033-d949c06b2150?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A0a219bcf-d1d3-45da-a033-d949c06b2150",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Boca Raton, FL",
-      "Nashville, TN"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Snowflake",
-      "SQL",
-      "Airflow",
-      "dbt",
-      "Python",
-      "CI/CD",
-      "LLMs",
-      "RAG",
-      "JavaScript",
-      "React"
-    ],
-    "posted": "2026-12-10T19:53:29.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d0f47e90-fc2e-4f0d-b75f-6d4533afad00",
-    "companyId": "company_4c2b255bcf710d62736860753dac5f78",
-    "company": "Aura",
-    "companyDomain": "aura.com",
-    "role": "Senior Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d0f47e90-fc2e-4f0d-b75f-6d4533afad00?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad0f47e90-fc2e-4f0d-b75f-6d4533afad00",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Databricks",
-      "Terraform"
-    ],
-    "posted": "2026-12-10T19:50:46.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4770c06b-e0bf-4abb-a125-efc9bdef34dd",
-    "companyId": "company_aa29c8b119bdce4680c79b4ecd409a31",
-    "company": "SmithRx",
-    "companyDomain": "smithrx.com",
-    "role": "Senior Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4770c06b-e0bf-4abb-a125-efc9bdef34dd?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4770c06b-e0bf-4abb-a125-efc9bdef34dd",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "PySpark",
-      "Python",
-      "Java",
-      "Go",
-      "C++",
-      "C#",
-      "Scala",
-      "Airflow",
-      "DBT",
-      "Looker",
-      "distributed systems"
-    ],
-    "posted": "2026-12-10T19:48:07.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:64befa36-fffb-421c-9d57-bef84ab58478",
-    "companyId": "company_0a44e590ea03d00eb3ddc4dbba4c4b69",
-    "company": "M9 Solutions",
-    "companyDomain": "m9solutions.com",
-    "role": "Integrations & Reporting Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/64befa36-fffb-421c-9d57-bef84ab58478?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A64befa36-fffb-421c-9d57-bef84ab58478",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "go",
-      "SQL"
-    ],
-    "posted": "2026-12-10T19:27:42.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:0b9ba94a-70b0-48bf-bf71-730458f3a2c5",
-    "companyId": "company_0a44e590ea03d00eb3ddc4dbba4c4b69",
-    "company": "M9 Solutions",
-    "companyDomain": "m9solutions.com",
-    "role": "Data Migration Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/0b9ba94a-70b0-48bf-bf71-730458f3a2c5?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A0b9ba94a-70b0-48bf-bf71-730458f3a2c5",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "SQL",
-      "Python"
-    ],
-    "posted": "2026-12-10T19:02:06.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d4e50189-4f96-4bef-b4c8-8f724e53bce8",
-    "companyId": "company_0a44e590ea03d00eb3ddc4dbba4c4b69",
-    "company": "M9 Solutions",
-    "companyDomain": "m9solutions.com",
-    "role": "Integrations & Reporting Support",
-    "applyUrl": "https://www.landed.jobs/jobs/d4e50189-4f96-4bef-b4c8-8f724e53bce8?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ad4e50189-4f96-4bef-b4c8-8f724e53bce8",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-10T19:01:58.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:50366483-8ecd-4683-be98-827861fbb6d7",
-    "companyId": "company_b854342f47338bc33adc4bf1834c27f9",
-    "company": "Tektronix",
-    "companyDomain": "ralliant.com",
-    "role": "Smart Factory Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/50366483-8ecd-4683-be98-827861fbb6d7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A50366483-8ecd-4683-be98-827861fbb6d7",
-    "location": "Fairport, NY",
-    "locations": [
-      "Fairport, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Databricks",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-10T18:16:50.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2e02fd5c-6c4e-4eee-ac13-d27411e3a8db",
-    "companyId": "company_3fc152cbee1b4075af09af0797598b0a",
-    "company": "Beast Industries",
-    "companyDomain": "mrbeastjobs.com",
-    "role": "Data Engineer, Measurement",
-    "applyUrl": "https://www.landed.jobs/jobs/2e02fd5c-6c4e-4eee-ac13-d27411e3a8db?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A2e02fd5c-6c4e-4eee-ac13-d27411e3a8db",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T17:58:41.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b98d9666-8f38-42ae-8d44-d0de00f7d26e",
-    "companyId": "company_1fff7ce64c4d91cffe56340f1ea6f9e4",
-    "company": "Cherokee Nation Businesses",
-    "companyDomain": "cherokeenationbusinesses.com",
-    "role": "Enterprise Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/b98d9666-8f38-42ae-8d44-d0de00f7d26e?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab98d9666-8f38-42ae-8d44-d0de00f7d26e",
-    "location": "Tulsa, OK",
-    "locations": [
-      "Tulsa, OK"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Azure",
-      "SQL",
-      "Python"
-    ],
-    "posted": "2026-12-10T17:30:12.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:8536646f-650c-45b9-aee5-3dbfd7dcc659",
-    "companyId": "company_79c5e8c09b485400c496539aae97a725",
-    "company": "Incedo",
-    "companyDomain": "incedoinc.com",
-    "role": "Senior Technical Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/8536646f-650c-45b9-aee5-3dbfd7dcc659?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A8536646f-650c-45b9-aee5-3dbfd7dcc659",
-    "location": "New Jersey, NJ",
-    "locations": [
-      "New Jersey, NJ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Scala",
-      "SQL",
-      "PySpark",
-      "Databricks",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-10T17:27:54.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6f3ebe5a-d704-48fa-9172-fe2ee457cd4a",
-    "companyId": "company_a26dfa3327d4bb7cda18ee792be40175",
-    "company": "Magpie Health Analytics",
-    "companyDomain": "magpiehealthanalytics.com",
-    "role": "Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6f3ebe5a-d704-48fa-9172-fe2ee457cd4a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6f3ebe5a-d704-48fa-9172-fe2ee457cd4a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Baltimore, MD"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "CI/CD",
-      "AWS",
-      "Snowflake"
-    ],
-    "posted": "2026-12-10T16:47:26.563Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:734c67b6-3e7d-4b09-9b68-ec55712e3617",
-    "companyId": "company_79c5e8c09b485400c496539aae97a725",
-    "company": "Incedo",
-    "companyDomain": "incedoinc.com",
-    "role": "Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/734c67b6-3e7d-4b09-9b68-ec55712e3617?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A734c67b6-3e7d-4b09-9b68-ec55712e3617",
-    "location": "New Jersey, NJ",
-    "locations": [
-      "New Jersey, NJ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-12-10T16:26:31.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:563685e1-c572-44fe-8ca5-d4cbcbaf22ae",
-    "companyId": "company_34c4d01145086e906787086edb0b4800",
-    "company": "Patch My PC",
-    "companyDomain": "patchmypc.com",
-    "role": "Manager, Business Intelligence Architecture",
-    "applyUrl": "https://www.landed.jobs/jobs/563685e1-c572-44fe-8ca5-d4cbcbaf22ae?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A563685e1-c572-44fe-8ca5-d4cbcbaf22ae",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Snowflake",
-      "Databricks",
-      "Azure"
-    ],
-    "posted": "2026-12-10T15:55:45.427Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:76e5470c-04f7-412a-8903-f9562e422e2d",
-    "companyId": "company_cd3535407a0e8d648f23548fa24bdc86",
-    "company": "Oowlish Technology",
-    "companyDomain": "oowlish.com",
-    "role": "Data Engineer (AWS & Amazon Redshift)",
-    "applyUrl": "https://www.landed.jobs/jobs/76e5470c-04f7-412a-8903-f9562e422e2d?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A76e5470c-04f7-412a-8903-f9562e422e2d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Dallas, TX",
-      "Georgia",
-      "Raleigh, NC",
-      "Charlotte, NC",
-      "Florida, NY",
-      "Memphis, TN",
-      "Columbus, OH"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "SQL",
-      "AWS",
-      "Infrastructure as Code",
-      "CI/CD"
-    ],
-    "posted": "2026-12-10T15:27:34.348Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:64292501-253e-4a48-9ef5-d1f6bfd22c2e",
-    "companyId": "company_634babe35cdf0b3d0521eda84f59e937",
-    "company": "Wipro Limited",
-    "companyDomain": "wipro.com",
-    "role": "Databrick Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/64292501-253e-4a48-9ef5-d1f6bfd22c2e?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A64292501-253e-4a48-9ef5-d1f6bfd22c2e",
-    "location": "Minneapolis, MN",
-    "locations": [
-      "Minneapolis, MN"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "Azure"
-    ],
-    "posted": "2026-12-10T14:45:06.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:075e317e-7f2f-4904-a93d-02dd7d66b213",
-    "companyId": "company_f0810933e20fec175f2741ad5820214d",
-    "company": "Orion Consortium, LLC",
-    "companyDomain": "orionconsortium.com",
-    "role": "Geospatial Developer / Engineer / Analyst - Pipeline",
-    "applyUrl": "https://www.landed.jobs/jobs/075e317e-7f2f-4904-a93d-02dd7d66b213?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A075e317e-7f2f-4904-a93d-02dd7d66b213",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "TS"
-    ],
-    "posted": "2026-12-10T13:24:09.686Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:14c20955-91bd-4caf-9063-a59a952647c9",
-    "companyId": "company_f0810933e20fec175f2741ad5820214d",
-    "company": "Orion Consortium, LLC",
-    "companyDomain": "orionconsortium.com",
-    "role": "Data Warehousing Specialist - Pipeline",
-    "applyUrl": "https://www.landed.jobs/jobs/14c20955-91bd-4caf-9063-a59a952647c9?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A14c20955-91bd-4caf-9063-a59a952647c9",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "TS"
-    ],
-    "posted": "2026-12-10T13:24:09.686Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:574de348-8b9f-4aea-9d85-0d4e16dc4eb3",
-    "companyId": "company_f0810933e20fec175f2741ad5820214d",
-    "company": "Orion Consortium, LLC",
-    "companyDomain": "orionconsortium.com",
-    "role": "Database Administrator - Pipeline",
-    "applyUrl": "https://www.landed.jobs/jobs/574de348-8b9f-4aea-9d85-0d4e16dc4eb3?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A574de348-8b9f-4aea-9d85-0d4e16dc4eb3",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "TS"
-    ],
-    "posted": "2026-12-10T13:24:09.686Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:95f8f834-7f90-4ed6-8b19-32b6beca10c7",
-    "companyId": "company_f0810933e20fec175f2741ad5820214d",
-    "company": "Orion Consortium, LLC",
-    "companyDomain": "orionconsortium.com",
-    "role": "Computer Systems Engineer / Architect - Pipeline",
-    "applyUrl": "https://www.landed.jobs/jobs/95f8f834-7f90-4ed6-8b19-32b6beca10c7?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A95f8f834-7f90-4ed6-8b19-32b6beca10c7",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "TS"
-    ],
-    "posted": "2026-12-10T13:24:09.686Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b73f78a9-9130-4155-a3e9-811115da7235",
-    "companyId": "company_f0810933e20fec175f2741ad5820214d",
-    "company": "Orion Consortium, LLC",
-    "companyDomain": "orionconsortium.com",
-    "role": "Database Architect - Pipeline",
-    "applyUrl": "https://www.landed.jobs/jobs/b73f78a9-9130-4155-a3e9-811115da7235?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab73f78a9-9130-4155-a3e9-811115da7235",
-    "location": "Fort Meade, MD",
-    "locations": [
-      "Fort Meade, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "TS"
-    ],
-    "posted": "2026-12-10T13:24:09.686Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4b02dd91-87ec-4097-9d44-59645b366cf6",
-    "companyId": "company_9c99964d22f2f5e0192addca58efaad4",
-    "company": "Dartmouth Health",
-    "companyDomain": "dartmouth-health.org",
-    "role": "Senior Database Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/4b02dd91-87ec-4097-9d44-59645b366cf6?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A4b02dd91-87ec-4097-9d44-59645b366cf6",
-    "location": "Lebanon",
-    "locations": [
-      "Lebanon"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T10:08:20.407Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b2e7cc14-7a34-43e8-9f62-10949cca0f6a",
-    "companyId": "company_9c99964d22f2f5e0192addca58efaad4",
-    "company": "Dartmouth Health",
-    "companyDomain": "dartmouth-health.org",
-    "role": "Senior Database Developer",
-    "applyUrl": "https://www.landed.jobs/jobs/b2e7cc14-7a34-43e8-9f62-10949cca0f6a?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab2e7cc14-7a34-43e8-9f62-10949cca0f6a",
-    "location": "Lebanon",
-    "locations": [
-      "Lebanon"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T10:08:20.407Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3ebfef32-c305-4eff-ad46-615dc0ba224c",
-    "companyId": "company_621cdb185a1510f4c2c3c5e39f9dd285",
-    "company": "SimIS Inc.",
-    "companyDomain": "simisinc.com",
-    "role": "Data Engineer (T&E)",
-    "applyUrl": "https://www.landed.jobs/jobs/3ebfef32-c305-4eff-ad46-615dc0ba224c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A3ebfef32-c305-4eff-ad46-615dc0ba224c",
-    "location": "Norfolk, VA",
-    "locations": [
-      "Norfolk, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-10T09:39:35.960Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:1ecce467-e77d-4872-ac98-1a005f6e0239",
-    "companyId": "company_b1bff7249c9f6dbd5ba2e00f70d96704",
-    "company": "HR Pundits Inc",
-    "companyDomain": "hrpundits.com",
-    "role": "Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1ecce467-e77d-4872-ac98-1a005f6e0239?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1ecce467-e77d-4872-ac98-1a005f6e0239",
-    "location": "Lewisville, TX",
-    "locations": [
-      "Lewisville, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-10T07:51:41.770Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c521098b-293b-486e-b334-467faffb1169",
-    "companyId": "company_b1bff7249c9f6dbd5ba2e00f70d96704",
-    "company": "HR Pundits Inc",
-    "companyDomain": "hrpundits.com",
-    "role": "Talend Admin",
-    "applyUrl": "https://www.landed.jobs/jobs/c521098b-293b-486e-b334-467faffb1169?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ac521098b-293b-486e-b334-467faffb1169",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T07:51:41.770Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:df2a03b9-eac0-4ad5-982f-b61c359c1eb4",
-    "companyId": "company_b1bff7249c9f6dbd5ba2e00f70d96704",
-    "company": "HR Pundits Inc",
-    "companyDomain": "hrpundits.com",
-    "role": "Talend Admin",
-    "applyUrl": "https://www.landed.jobs/jobs/df2a03b9-eac0-4ad5-982f-b61c359c1eb4?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Adf2a03b9-eac0-4ad5-982f-b61c359c1eb4",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T07:51:41.770Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e61d8a4d-af20-4383-9edd-111e5083068f",
-    "companyId": "company_b1bff7249c9f6dbd5ba2e00f70d96704",
-    "company": "HR Pundits Inc",
-    "companyDomain": "hrpundits.com",
-    "role": "Sr Palantir Admin",
-    "applyUrl": "https://www.landed.jobs/jobs/e61d8a4d-af20-4383-9edd-111e5083068f?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ae61d8a4d-af20-4383-9edd-111e5083068f",
-    "location": "Plano, TX",
-    "locations": [
-      "Plano, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T07:51:41.770Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3d78edf6-c8a9-45d6-8421-7b1d89c17052",
-    "companyId": "company_60f14c36cacf2111e7cd97b97a29ed9c",
-    "company": "AMERICAN SYSTEMS",
-    "companyDomain": "americansystems.com",
-    "role": "MAVEN System Administrator",
-    "applyUrl": "https://www.landed.jobs/jobs/3d78edf6-c8a9-45d6-8421-7b1d89c17052?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A3d78edf6-c8a9-45d6-8421-7b1d89c17052",
-    "location": "Quantico, VA, US",
-    "locations": [
-      "Quantico, VA, US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Databricks",
-      "Tableau",
-      "Power BI",
-      "TS"
-    ],
-    "posted": "2026-12-10T05:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:07008e37-b000-4251-b050-e936be3cb29c",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "Oracle DBA & PostgreSQL Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/07008e37-b000-4251-b050-e936be3cb29c?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A07008e37-b000-4251-b050-e936be3cb29c",
-    "location": "Livonia, MI",
-    "locations": [
-      "Livonia, MI"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T04:00:49.045Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:1269d880-e227-4702-b0bb-b267e15613bf",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "GCP Data Engineer Ontology",
-    "applyUrl": "https://www.landed.jobs/jobs/1269d880-e227-4702-b0bb-b267e15613bf?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1269d880-e227-4702-b0bb-b267e15613bf",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-10T04:00:49.045Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:14f8cefc-4f7b-4577-ad75-65970e2e2b28",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "AWS Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/14f8cefc-4f7b-4577-ad75-65970e2e2b28?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A14f8cefc-4f7b-4577-ad75-65970e2e2b28",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T04:00:49.045Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6df90940-17ac-4645-ad64-6366a93c34af",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "Big Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6df90940-17ac-4645-ad64-6366a93c34af?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A6df90940-17ac-4645-ad64-6366a93c34af",
-    "location": "Lansing, MI",
-    "locations": [
-      "Lansing, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T04:00:49.045Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:a5a733d2-b86f-4428-9cd0-51f69f31bfcf",
-    "companyId": "company_73b7cab9513a3b3a58ad8d468e2f485b",
-    "company": "Select Minds",
-    "companyDomain": "selectmindsllc.com",
-    "role": "Data Architect II",
-    "applyUrl": "https://www.landed.jobs/jobs/a5a733d2-b86f-4428-9cd0-51f69f31bfcf?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Aa5a733d2-b86f-4428-9cd0-51f69f31bfcf",
-    "location": "Lansing, MI",
-    "locations": [
-      "Lansing, MI"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T04:00:49.045Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b6a66419-0f4a-4c9f-8762-44c6a0d0cd86",
-    "companyId": "company_fa38fd271bd93c18cea8e8756d4070c9",
-    "company": "Endor Labs",
-    "companyDomain": "endorlabs.com",
-    "role": "Sr Data Engineer, Growth & Data Ops",
-    "applyUrl": "https://www.landed.jobs/jobs/b6a66419-0f4a-4c9f-8762-44c6a0d0cd86?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3Ab6a66419-0f4a-4c9f-8762-44c6a0d0cd86",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "containers",
-      "BigQuery",
-      "Snowflake",
-      "Databricks"
-    ],
-    "posted": "2026-12-10T01:54:23.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:09e3584a-25bd-418d-9525-8d7f7a6879ee",
-    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
-    "company": "Praxis Engineering",
-    "companyDomain": "praxiseng.com",
-    "role": "Data Engineer Principal",
-    "applyUrl": "https://www.landed.jobs/jobs/09e3584a-25bd-418d-9525-8d7f7a6879ee?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A09e3584a-25bd-418d-9525-8d7f7a6879ee",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "AWS",
-      "SQL",
-      "Airflow"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:13deae1b-9f12-4885-9f4b-581013b3bc97",
-    "companyId": "company_f639b32d415748eb55e46cee653acd2d",
-    "company": "The Aerospace Corporation",
-    "companyDomain": "aerospace.org",
-    "role": "Data Engineer / Data Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/13deae1b-9f12-4885-9f4b-581013b3bc97?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A13deae1b-9f12-4885-9f4b-581013b3bc97",
-    "location": "Boulder, CO",
-    "locations": [
-      "Boulder, CO"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:1a5984ad-a94f-4be6-92ec-08ac2b293b09",
-    "companyId": "company_952783d49271cced696f09c400303665",
-    "company": "Crescent Energy",
-    "companyDomain": "crescentenergyco.com",
-    "role": "Senior Data Engineer – Upstream Oil & Gas",
-    "applyUrl": "https://www.landed.jobs/jobs/1a5984ad-a94f-4be6-92ec-08ac2b293b09?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1a5984ad-a94f-4be6-92ec-08ac2b293b09",
-    "location": "Houston, TX",
-    "locations": [
-      "Houston, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "Snowflake",
-      "Power BI"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:1d106dae-6e47-4646-b641-4b922dd69cf5",
-    "companyId": "company_4f9e8686e2f1ba6f84102a607126e869",
-    "company": "Elire",
-    "companyDomain": "elire.com",
-    "role": "AI Data Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1d106dae-6e47-4646-b641-4b922dd69cf5?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A1d106dae-6e47-4646-b641-4b922dd69cf5",
-    "location": "Minneapolis, MN · US",
-    "locations": [
-      "Minneapolis, MN",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "vector search"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:312b83c9-1e7d-4868-93fa-68cbb87c9f6b",
-    "companyId": "company_b36d41f7e3ec18721742869a9b847bf8",
-    "company": "Unisys",
-    "companyDomain": "unisys.com",
-    "role": "Database Manager (Oracle/SQL Server/PostgreSQL) - Federal Civilian",
-    "applyUrl": "https://www.landed.jobs/jobs/312b83c9-1e7d-4868-93fa-68cbb87c9f6b?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A312b83c9-1e7d-4868-93fa-68cbb87c9f6b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "",
-    "skills": [
-      "Java",
-      ".NET",
-      "SQL"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3e4653f6-372b-4730-bd2e-ce93c2a50d08",
-    "companyId": "company_ff06c94f81492a238719bb65471fbd32",
-    "company": "Usbank",
-    "companyDomain": "usbank.com",
-    "role": "Sr. Software Engineer (SQL Server Database Engineer)",
-    "applyUrl": "https://www.landed.jobs/jobs/3e4653f6-372b-4730-bd2e-ce93c2a50d08?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A3e4653f6-372b-4730-bd2e-ce93c2a50d08",
-    "location": "Atlanta, GA",
-    "locations": [
-      "Atlanta, GA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Azure",
-      "Spark",
-      "Databricks",
-      "Python",
-      "CI/CD"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:46885151-83dd-479f-b595-295d11ab0c07",
-    "companyId": "company_56ea76b8222484f4064cb8e0bedd55e3",
-    "company": "Empower",
-    "companyDomain": "empower.com",
-    "role": "Senior Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/46885151-83dd-479f-b595-295d11ab0c07?utm_source=github&utm_medium=referral&utm_campaign=github-data-engineer-jobs&utm_content=job%3A46885151-83dd-479f-b595-295d11ab0c07",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "dbt",
-      "Snowflake",
-      "PostgreSQL"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "C",
     "companyBadges": []
   }
 ]
